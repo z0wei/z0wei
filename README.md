@@ -1,5 +1,5 @@
 &#x20;\<p align="center">
-&#x20; \<img src="[https://media.tenor.com/wxhwrp30VkgAAAAi/ayaya-club-ayaya.gif](https://media.tenor.com/wxhwrp30VkgAAAAi/ayaya-club-ayaya.gif)" width="260"/>
+&#x20; \<img src="[https://media.tenor.com/wxhwrp30VkgAAAAi/ayaya-club-ayaya.gif](https://media.tenor.com/wxhwrp30VkgAAAAi/ayaya-club-ayaya.gif)" width="260" alt="Ayaya GIF"/>
 \</p>
 
 \<h1 align="center">Hi, I'm z0wei 👋\</h1>
@@ -34,18 +34,18 @@ I enjoy exploring how applications and networks work, solving security labs, doc
 | **Network Security**  | Nmap, Wireshark, TCP/IP, DNS, HTTP           |
 | **Security Tools**    | Hydra, Netcat                                |
 | **Programming**       | Python, socket programming, automation       |
-| **Concurrency**       | Python ThreadPoolExecutor, multithreading    |
+| **Concurrency**       | ThreadPoolExecutor, multithreading           |
 | **Operating Systems** | Kali Linux, Windows                          |
 | **Version Control**   | Git, GitHub                                  |
 
-*These are tools and technologies I have used or am currently studying. I'm continuously improving my practical skills.*
+*Tools and technologies I have practical experience with or am currently studying.*
 
 ---
 
 ## 📖 Current Learning
 
 - 🟢 Solving and documenting PortSwigger Web Security Academy labs
-- 🟢 Studying web application vulnerabilities and security concepts
+- 🟢 Studying web application vulnerabilities
 - 🟢 Developing Python tools for networking and security automation
 - 🔄 Improving Linux command-line skills
 - 🔄 Deepening my understanding of network security
@@ -59,7 +59,7 @@ I enjoy exploring how applications and networks work, solving security labs, doc
 
 A personal knowledge base containing notes, explanations, and documented lab solutions.
 
-- Organized by learning stages
+- Organized learning materials
 - Documented techniques and concepts
 - Personal reference for revision and practice
 
