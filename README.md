@@ -1,10 +1,10 @@
 &#x20;<p align="center">
-&#x20; <img src="[https://media.tenor.com/wxhwrp30VkgAAAAi/ayaya-club-ayaya.gif](https://media.tenor.com/wxhwrp30VkgAAAAi/ayaya-club-ayaya.gif)" width="260" alt="Ayaya GIF"/>
+&#x20; <img src="[https://media.tenor.com/wxhwrp30VkgAAAAi/ayaya-club-ayaya.gif](https://media.tenor.com/wxhwrp30VkgAAAAi/ayaya-club-ayaya.gif)" width="260" alt="Ayaya GIF">
 </p>
 
-<h1 align="center">Hi, I'm z0wei 👋\</h1>
+<h1 align="center">Hi, I'm z0wei 👋</h1>
 
-<h3 align="center">Cybersecurity Student | Aspiring Penetration Tester\</h3>
+<h3 align="center">Cybersecurity Student | Aspiring Penetration Tester</h3>
 
 <p align="center">
 &#x20; \<i>Learning cybersecurity through hands-on practice, research, and building tools.\</i>
