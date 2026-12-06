@@ -91,32 +91,24 @@ My first independently developed Python networking tool.
 
 ---
 
-## 📊 GitHub Stats
+## 🧰 Technologies & Tools
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=z0wei&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=z0wei&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🔥 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=z0wei&theme=react-dark&hide_border=true" />
-</p>
-
----
-
-<p align="center">
-  <i>"Security is not a product, but a process."</i>
-  <br/>
-  — Bruce Schneier
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </p>
 
 <p align="center">
-  <b>Always learning. Always building.</b>
+  <img src="https://img.shields.io/badge/TCP%2FIP-CC3333?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Networking-444444?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/HTTP-6741D9?style=for-the-badge"/>
 </p>
