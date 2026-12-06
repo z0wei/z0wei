@@ -1,85 +1,110 @@
-<p align="center">
-  <img src="https://media.tenor.com/wxhwrp30VkgAAAAi/ayaya-club-ayaya.gif" width="300"/>
-</p>
-# 👋 Hello, I'm ...
+&#x20;\<p align="center">
+&#x20; \<img src="[https://media.tenor.com/wxhwrp30VkgAAAAi/ayaya-club-ayaya.gif](https://media.tenor.com/wxhwrp30VkgAAAAi/ayaya-club-ayaya.gif)" width="260"/>
+\</p>
 
-## 💻 Web Pentesting · Information Security
+\<h1 align="center">Hi, I'm z0wei 👋\</h1>
 
----
+\<h3 align="center">Cybersecurity Student | Aspiring Penetration Tester\</h3>
 
-### 👨‍💻 About Me
-
-I'm a **16-year-old student** passionate about cybersecurity, with a strong focus on **web application penetration testing**. Currently, I'm diving deep into the world of ethical hacking, studying both the theoretical and practical aspects of information security.
-
-- 🧑 **Age:** 16 years old
-- 🎯 **Goal:** BSCP certification → Junior Penetration Tester
-- 🎓 **Education:** Information Security of Automated Systems (specialized program)
-- 🇷🇺 Based in Russia
-
-
-![Ha-ha](https://media.tenor.com/-WEizP3LZb8AAAAi/ha-ha.gif)
----
-
-### 🛠️ Technical Skills
-
-| Area | Technologies / Tools |
-| :--- | :--- |
-| **Web Pentesting** | Burp Suite Pro, OWASP Top 10, SQLi, XSS, SSRF, CSRF, IDOR, JWT, API Security |
-| **Network & Recon** | Nmap, Hydra, Netcat, Wireshark, DNS enumeration |
-| **OS & Scripting** | Linux (Kali, Ubuntu), Bash, Python (automation scripts) |
-| **Security Concepts** | Authentication bypasses, Access control flaws, Business logic vulnerabilities |
+\<p align="center">
+&#x20; \<i>Learning cybersecurity through hands-on practice, research, and building tools.\</i>
+\</p>
 
 ---
 
-### 📖 Current Learning Path
+## 👨‍💻 About Me
 
-- 🟢 **PortSwigger Web Security Academy** — 31 topics, from Apprentice to Expert level
-- 🟢 **Burp Suite Certified Practitioner (BSCP)** — preparation in progress
-- 🟢 Building a personal cheatsheet repository for every lab I solve
-- 🟢 Hands-on practice with CTF platforms (TryHackMe, Hack The Box)
+I'm a cybersecurity student focused on **web application security, network security, and penetration testing**.
 
----
+I enjoy exploring how applications and networks work, solving security labs, documenting what I learn, and developing my own tools with Python.
 
-### 🏆 Achievements & Goals
-
-- ✅ Completed: Basic SQL injection, XSS, CSRF, access control labs
-- ✅ Completed: PortSwigger lab series — SQL UNION attacks, column detection, data exfiltration
-- 🔄 In progress: Full OWASP Top 10 coverage
-- 🎯 Next milestone: BSCP exam
-- 🎯 Long-term: Work as a professional penetration tester
+- 🎯 **Goal:** Become a professional Penetration Tester
+- 🌐 **Focus:** Web Security & Network Pentesting
+- 🐍 **Programming:** Python
+- 📚 **Current focus:** PortSwigger Web Security Academy and Python security tools
+- 🏅 **Long-term goal:** Burp Suite Certified Practitioner (BSCP)
 
 ---
 
-### 📂 What You'll Find in This Repo
+## 🛠️ Technical Skills & Tools
 
-This repository contains my personal **notes, cheatsheets, and write-ups** for every PortSwigger lab I solve. It's a living documentation of my learning journey — useful for revision, reference, and helping others.
+| Area                  | Knowledge & Tools                            |
+| :-------------------- | :------------------------------------------- |
+| **Web Security**      | Burp Suite, PortSwigger Web Security Academy |
+| **Network Security**  | Nmap, Wireshark, TCP/IP, DNS, HTTP           |
+| **Security Tools**    | Hydra, Netcat                                |
+| **Programming**       | Python, socket programming, automation       |
+| **Concurrency**       | Python ThreadPoolExecutor, multithreading    |
+| **Operating Systems** | Kali Linux, Windows                          |
+| **Version Control**   | Git, GitHub                                  |
 
----
-
-### 📬 Connect With Me
-
-- 📧 Email: zowei59@gmail.com
-- 💬 Telegram: @Zowweeiii
-- 🌐 GitHub: z0wei
-- 🌐 hackthebox: z0wei
----
-
-### 📊 GitHub Stats
-
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=z0wei&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=z0wei&layout=compact&theme=tokyonight)
+*These are tools and technologies I have used or am currently studying. I'm continuously improving my practical skills.*
 
 ---
 
-### 🔥 GitHub Activity
+## 📖 Current Learning
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=z0wei&theme=react-dark)](https://github.com/YOUR_USERNAME)
+- 🟢 Solving and documenting PortSwigger Web Security Academy labs
+- 🟢 Studying web application vulnerabilities and security concepts
+- 🟢 Developing Python tools for networking and security automation
+- 🔄 Improving Linux command-line skills
+- 🔄 Deepening my understanding of network security
+- 🎯 Preparing for the BSCP certification
 
 ---
 
-> *"Security is not a product, but a process." — Bruce Schneier*
+## 🏆 Projects & Achievements
+
+### 📚 PortSwigger Web Security Academy Notes
+
+A personal knowledge base containing notes, explanations, and documented lab solutions.
+
+- Organized by learning stages
+- Documented techniques and concepts
+- Personal reference for revision and practice
+
+**Repository:** [Ctrl-C-Ctrl-V](https://github.com/z0wei/Ctrl-C-Ctrl-V)
+
+### 🐍 Python TCP Port Scanner
+
+My first independently developed Python networking tool.
+
+- TCP port scanning
+- IP address and domain support
+- Configurable multithreading
+- Input validation and error handling
+- Basic service name lookup
+- Scan statistics and execution time
+
+**Repository:** [python-tcp-port-scanner](https://github.com/z0wei/python-tcp-port-scanner)
 
 ---
 
-⭐ **Feel free to star this repository** if you find my notes helpful!
+## 🎯 Future Goals
+
+- Improve Python programming and code quality
+- Build more practical cybersecurity tools
+- Expand knowledge of web application security
+- Improve network penetration testing skills
+- Complete more PortSwigger Academy labs
+- Work towards the BSCP certification
+
+---
+
+## 📊 GitHub Stats
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=z0wei&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=z0wei\&show_icons=true\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=z0wei&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=z0wei\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 🔥 GitHub Activity
+
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=z0wei&theme=react-dark&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=z0wei\&theme=react-dark\&hide_border=true)" /> \</p>
+
+---
+
+\<p align="center">   \<i>"Security is not a product, but a process."\</i>   \<br/>   — Bruce Schneier \</p>
+
+\<p align="center">   \<b>Always learning. Always building.\</b> \</p>
