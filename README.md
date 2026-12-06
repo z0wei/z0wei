@@ -1,5 +1,5 @@
-&#x20;<p align="center">
-&#x20; <img src="[https://media.tenor.com/wxhwrp30VkgAAAAi/ayaya-club-ayaya.gif](https://media.tenor.com/wxhwrp30VkgAAAAi/ayaya-club-ayaya.gif)" width="260" alt="Ayaya GIF">
+<p align="center">
+  <img src="https://media.tenor.com/wxhwrp30VkgAAAAi/ayaya-club-ayaya.gif" width="260" alt="Ayaya GIF"/>
 </p>
 
 <h1 align="center">Hi, I'm z0wei 👋</h1>
