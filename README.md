@@ -1,14 +1,14 @@
-&#x20;\<p align="center">
-&#x20; \<img src="[https://media.tenor.com/wxhwrp30VkgAAAAi/ayaya-club-ayaya.gif](https://media.tenor.com/wxhwrp30VkgAAAAi/ayaya-club-ayaya.gif)" width="260" alt="Ayaya GIF"/>
-\</p>
+&#x20;<p align="center">
+&#x20; <img src="[https://media.tenor.com/wxhwrp30VkgAAAAi/ayaya-club-ayaya.gif](https://media.tenor.com/wxhwrp30VkgAAAAi/ayaya-club-ayaya.gif)" width="260" alt="Ayaya GIF"/>
+</p>
 
-\<h1 align="center">Hi, I'm z0wei 👋\</h1>
+<h1 align="center">Hi, I'm z0wei 👋\</h1>
 
-\<h3 align="center">Cybersecurity Student | Aspiring Penetration Tester\</h3>
+<h3 align="center">Cybersecurity Student | Aspiring Penetration Tester\</h3>
 
-\<p align="center">
+<p align="center">
 &#x20; \<i>Learning cybersecurity through hands-on practice, research, and building tools.\</i>
-\</p>
+</p>
 
 ---
 
@@ -93,18 +93,30 @@ My first independently developed Python networking tool.
 
 ## 📊 GitHub Stats
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=z0wei&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=z0wei\&show_icons=true\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=z0wei&show_icons=true&theme=tokyonight&hide_border=true" />
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=z0wei&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=z0wei\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=z0wei&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
 ## 🔥 GitHub Activity
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=z0wei&theme=react-dark&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=z0wei\&theme=react-dark\&hide_border=true)" /> \</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=z0wei&theme=react-dark&hide_border=true" />
+</p>
 
 ---
 
-\<p align="center">   \<i>"Security is not a product, but a process."\</i>   \<br/>   — Bruce Schneier \</p>
+<p align="center">
+  <i>"Security is not a product, but a process."</i>
+  <br/>
+  — Bruce Schneier
+</p>
 
-\<p align="center">   \<b>Always learning. Always building.\</b> \</p>
+<p align="center">
+  <b>Always learning. Always building.</b>
+</p>
