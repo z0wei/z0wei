@@ -7,7 +7,7 @@
 <h3 align="center">Cybersecurity Student | Aspiring Penetration Tester</h3>
 
 <p align="center">
-&#x20; \<i>Learning cybersecurity through hands-on practice, research, and building tools.\</i>
+  <i>Learning cybersecurity through hands-on practice, research, and building tools.</i>
 </p>
 
 ---
@@ -28,15 +28,15 @@ I enjoy exploring how applications and networks work, solving security labs, doc
 
 ## 🛠️ Technical Skills & Tools
 
-| Area                  | Knowledge & Tools                            |
-| :-------------------- | :------------------------------------------- |
-| **Web Security**      | Burp Suite, PortSwigger Web Security Academy |
-| **Network Security**  | Nmap, Wireshark, TCP/IP, DNS, HTTP           |
-| **Security Tools**    | Hydra, Netcat                                |
-| **Programming**       | Python, socket programming, automation       |
-| **Concurrency**       | ThreadPoolExecutor, multithreading           |
-| **Operating Systems** | Kali Linux, Windows                          |
-| **Version Control**   | Git, GitHub                                  |
+| Area | Knowledge & Tools |
+| :--- | :--- |
+| **Web Security** | Burp Suite, PortSwigger Web Security Academy |
+| **Network Security** | Nmap, Wireshark, TCP/IP, DNS, HTTP |
+| **Security Tools** | Hydra, Netcat |
+| **Programming** | Python, socket programming, automation |
+| **Concurrency** | ThreadPoolExecutor, multithreading |
+| **Operating Systems** | Kali Linux, Windows |
+| **Version Control** | Git, GitHub |
 
 *Tools and technologies I have practical experience with or am currently studying.*
 
