@@ -4,6 +4,20 @@
 
 <h1 align="center">Hi, I'm z0wei 👋</h1>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/CYBERSECURITY-0d1117?style=for-the-badge&logo=hackthebox&logoColor=ff3333"/>
+  <img src="https://img.shields.io/badge/WEB_PENTESTING-0d1117?style=for-the-badge&logo=owasp&logoColor=ff3333"/>
+  <img src="https://img.shields.io/badge/PYTHON-0d1117?style=for-the-badge&logo=python&logoColor=ff3333"/>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LEARN-ff3333?style=flat-square"/>
+  <img src="https://img.shields.io/badge/BUILD-ff3333?style=flat-square"/>
+  <img src="https://img.shields.io/badge/SECURE-ff3333?style=flat-square"/>
+</p>
+
 <h3 align="center">Cybersecurity Student | Aspiring Penetration Tester</h3>
 
 <p align="center">
